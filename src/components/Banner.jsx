@@ -28,7 +28,7 @@ export default function Banner() {
           margin: 0,
         }}
       >
-        hello, claude!
+        hi, claude!
       </h1>
     </section>
   )
